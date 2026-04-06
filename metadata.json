@@ -1,0 +1,5 @@
+{
+  "name": "NeuralView CNN Classifier",
+  "description": "A professional UI for machine learning image classification using convolutional neural networks.",
+  "requestFramePermissions": []
+}
